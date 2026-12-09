@@ -11,13 +11,13 @@ import org.firstinspires.ftc.robotcore.external.Telemetry;
 public class Robot {
 
     public final Drive drive;
-    public final Shooter shooter;
-    public final CameraSystem camera;
+    // public final Shooter shooter;
+    // public final CameraSystem camera;
 
     public Robot(HardwareMap hw, Telemetry tel) {
         drive = new Drive(hw, tel);
-        shooter = new Shooter(hw, tel);
-        camera = new CameraSystem(hw, tel);
+       // shooter = new Shooter(hw, tel);
+       // camera = new CameraSystem(hw, tel);
 
         if (tel != null) {
             tel.addLine("Robot: initialized");
@@ -27,7 +27,7 @@ public class Robot {
 
     public void stopAll() {
         drive.stop();
-        shooter.stop();
-        camera.stop();
+     //   shooter.stop();
+     //   camera.stop();
     }
 }
